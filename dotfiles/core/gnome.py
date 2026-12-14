@@ -46,6 +46,7 @@ class Gsettings:
         self.set("org.gnome.desktop.interface", "show-battery-percentage", "true")
         self.set("org.gnome.desktop.interface", "enable-hot-corners", "false")
         self.set("org.gnome.desktop.peripherals.mouse", "accel-profile", "flat")
+        self.set("org.gnome.settings-daemon.plugins.housekeeping", "donation-reminder-enabled", "false")
 
         self.set("org.gnome.desktop.datetime", "automatic-timezone", "true")
         self.set("org.gnome.desktop.interface", "clock-format", "24h")
