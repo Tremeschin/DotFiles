@@ -1,0 +1,15 @@
+[project]
+name        = "dotfiles"
+description = "Sensible system dotfiles"
+classifiers = ["Private :: Do Not Upload"]
+version     = "1.0"
+license     = "MIT"
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+dot = "dotfiles.__main__:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
