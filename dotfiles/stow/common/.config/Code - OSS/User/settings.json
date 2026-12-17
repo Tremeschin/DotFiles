@@ -1,0 +1,88 @@
+{
+    // Native
+    "chat.titleBar.openInAgentsWindow.enabled": false,
+    "chat.titleBar.signIn.enabled": false,
+    "editor.autoClosingBrackets": "beforeWhitespace",
+    "editor.cursorSmoothCaretAnimation": "on",
+    "editor.fontFamily": "Comic Mono",
+    "editor.fontLigatures": false,
+    "editor.fontWeight": "bold",
+    "editor.inlayHints.enabled": "offUnlessPressed",
+    "editor.minimap.renderCharacters": false,
+    "editor.mouseWheelScrollSensitivity": 6,
+    "editor.mouseWheelZoom": true,
+    "editor.rulers": [80, 100],
+    "editor.smoothScrolling": true,
+    "editor.stickyScroll.enabled": true,
+    "explorer.autoReveal": false,
+    "explorer.compactFolders": false,
+    "explorer.confirmDelete": false,
+    "explorer.confirmDragAndDrop": false,
+    "explorer.decorations.colors": false,
+    "extensions.autoUpdate": "off",
+    "extensions.autoUpdateDelay": 72,
+    "files.insertFinalNewline": true,
+    "files.trimFinalNewlines": true,
+    "files.trimTrailingWhitespace": true,
+    "git.confirmSync": false,
+    "git.enableCommitSigning": true,
+    "scm.repositories.selectionMode": "single",
+    "telemetry.telemetryLevel": "off",
+    "update.mode": "none",
+    "window.commandCenter": false,
+    "window.title": " ",
+    "window.zoomLevel": 2,
+    "workbench.colorTheme": "Synestheme Dark",
+    "workbench.editor.useModal": "off",
+    "workbench.enableExperiments": false,
+    "workbench.iconTheme": "monospace",
+    "workbench.list.smoothScrolling": true,
+    "workbench.navigationControl.enabled": false,
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
+    "workbench.startupEditor": "none",
+    "workbench.tree.indent": 16,
+    "workbench.tree.renderIndentGuides": "always",
+
+    // Rust
+    "rust-analyzer.cargo.features": "all",
+    "rust-analyzer.checkOnSave": false,
+    "rust-analyzer.initializeStopped": true,
+    "rust-analyzer.lens.enable": false,
+    "rust-analyzer.rustfmt.extraArgs": ["+nightly"],
+
+    // Python
+    "[python]": {
+        "editor.formatOnSave": false,
+        "editor.defaultFormatter": null,
+        "editor.codeActionsOnSave": {
+            "source.organizeImports": "explicit",
+            "source.fixAll.convertImportFormat": "always",
+        },
+    },
+
+    // Typst
+    "tinymist.preview.scrollSync": "never",
+    "tinymist.typingContinueCommentsOnNewline": false,
+
+    // LaTeX
+    "latex-workshop.latex.recipe.default": "tectonic",
+    "latex-workshop.latex.autoBuild.run": "onSave",
+    "latex-workshop.latex.outDir": "%DIR%",
+    "latex-workshop.latex.recipes": [
+        {
+            "name": "tectonic",
+            "tools": ["tectonic"]
+        }
+    ],
+    "latex-workshop.latex.tools": [
+        {
+            "name": "tectonic",
+            "command": "tectonic",
+            "args": [
+                "-X", "compile",
+                "--outdir", "%OUTDIR%",
+                "%DOC_EXT%"
+            ],
+        }
+    ],
+}
