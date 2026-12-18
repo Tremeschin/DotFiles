@@ -9,6 +9,7 @@ dependencies = [
     "attrs",
     "cyclopts",
     "parsenaut",
+    "platformdirs",
 ]
 
 [project.scripts]

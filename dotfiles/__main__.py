@@ -3,15 +3,11 @@ from pathlib import Path
 
 from parsenaut.cyclopts import Launcher
 
-from dotfiles.stow import Stow
 
-
-def main():
+def main() -> None:
     launcher = Launcher(keyword="System")
-
-    # Temporary
-    stow = Stow()
-    stow.sources.append(Path(__file__).parent.joinpath("stow", "common"))
-    launcher.cli.command(stow.sync)
-
+    launcher.smart(
+        package=Path(__file__).parent,
+        directories=["machine"]
+    )
     launcher.cli(sys.argv[1:])

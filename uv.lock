@@ -43,6 +43,7 @@ dependencies = [
     { name = "attrs" },
     { name = "cyclopts" },
     { name = "parsenaut" },
+    { name = "platformdirs" },
 ]
 
 [package.metadata]
@@ -50,6 +51,7 @@ requires-dist = [
     { name = "attrs" },
     { name = "cyclopts" },
     { name = "parsenaut" },
+    { name = "platformdirs", specifier = ">=4.16.0" },
 ]
 
 [[package]]
@@ -82,6 +84,15 @@ dependencies = [
 ]
 wheels = [
     { url = "https://files.pythonhosted.org/packages/4a/f5/5a26dc5281bb404a277af186c9f8fd202e7e0bf5567ede8e044259579a56/parsenaut-0.3.0-py3-none-any.whl", hash = "sha256:761216d4e7991d4a9f4b4e78f31c71b9df8d838263c994fc87ac895883f614e2", size = 4455, upload-time = "2026-10-21T04:55:28.02Z" },
+]
+
+[[package]]
+name = "platformdirs"
+version = "4.16.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/b8/8d/c3b0840a40572d99481fdec63432d5c628be59b9757f1c94252c6196a8b6/platformdirs-4.16.0.tar.gz", hash = "sha256:95b650a05a7ff99a7b1dc618e19ae3fd4711431d0bd42fef3ece7d4014b6a2ef", size = 90767, upload-time = "2026-12-18T00:04:30.806Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/f3/6a/0fa5bfa0587d7d9285b6d07bfbd1b27bd73cfd934119bd58998e77550c4d/platformdirs-4.16.0-py3-none-any.whl", hash = "sha256:b1e850499b77dd0c1d949a34c72f54efa964c59e66eb94bcc9ea05ceeb33dc18", size = 95660, upload-time = "2026-12-18T00:04:29.487Z" },
 ]
 
 [[package]]
