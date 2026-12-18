@@ -80,6 +80,11 @@ class Stow:
     sources: list[Path] = Factory(list)
     """Ordered directories to sync"""
 
+    @staticmethod
+    def get(source: str) -> Path:
+        """Get a sources path in stow package"""
+        return Path(__file__).parent.joinpath(source)
+
     @property
     def tracker(self) -> Path:
         """Symlinked known files tracker"""
